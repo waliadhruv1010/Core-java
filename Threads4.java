@@ -1,0 +1,17 @@
+class Threads4{
+    public static void main(String[] args) throws InterruptedException {
+        Thread t1 = new Thread(()->
+    System.out.println("Low Priority"));
+    
+
+    Thread t2 = new Thread(()->
+    System.out.println("Max Priority"));
+
+    t1.setPriority(Thread.MIN_PRIORITY);
+    t2.setPriority(Thread.MAX_PRIORITY);
+
+    t1.start();
+    t2.start();
+
+    }
+}
